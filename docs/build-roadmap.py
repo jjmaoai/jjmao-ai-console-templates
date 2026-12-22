@@ -32,12 +32,14 @@ for no, group, name, bg, accent, style, feature, status in gallery_rows:
     title = esc(name)
     category = esc(groups[group])
     search = esc(" ".join([no, name, groups[group], style, feature]), quote=True)
-    badge = "<b>FINALE</b>" if no == "40" else ""
+    fin = '<b class="fin">FINALE</b>' if no == "40" else ""
     cards.append(f"""
     <a class="card" href="{link}" aria-labelledby="title-{no}" data-group="{group}" data-find="{search}">
-      <div class="screen"><img src="docs/previews/{no}.jpg" loading="lazy" width="1280" height="800" alt=""></div>
-      <div class="meta"><span>{no} / {category}</span>{badge}</div>
-      <h2 id="title-{no}">{title}</h2>
+      <div class="win">
+        <div class="win-bar"><span class="win-id"><i></i>No.{no}</span><span class="win-cat">{category}{fin}</span></div>
+        <div class="screen"><img src="docs/previews/{no}.jpg" loading="lazy" width="1280" height="800" alt="{title}工作台界面预览"></div>
+      </div>
+      <div class="card-body"><h2 id="title-{no}">{title}</h2><span class="card-open" aria-hidden="true">打开样板 ↗</span></div>
     </a>""")
 nav = "".join(f'<button class="filter" data-group="{g}">{esc(n)}</button>' for g,n in r.GROUPS)
 flow_desc = getattr(r, "FLOW_DESC", {})
@@ -45,7 +47,7 @@ flows = []
 for g, gname in r.GROUPS:
     count = sum(1 for row in r.T if row[1] == g and row[7] == "ready")
     flows.append(f"""
-    <button class="flow" type="button" data-jump="{g}" aria-label="查看{esc(gname)}的 {count} 套 AI 工作台">
+    <button class="flow" type="button" data-jump="{g}" data-letter="{g}" aria-label="查看{esc(gname)}的 {count} 套 AI 工作台样板">
       <span class="flow-top"><i>{g}</i><em>{count} 套</em></span>
       <strong>{esc(gname)}</strong>
       <span class="flow-desc">{esc(flow_desc.get(g, ""))}</span>

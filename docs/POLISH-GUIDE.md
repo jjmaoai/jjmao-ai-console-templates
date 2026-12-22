@@ -33,7 +33,7 @@
 
 ## 新对话开场白（复制使用）
 ```
-这是开源「AI 中控台 UI 模板合集」项目（附压缩包）。04–40 已由 Codex 按 docs/codex/ 的规格开发完成。
+这是开源「AI AI 工作台 UI 模板合集」项目（附压缩包）。04–40 已由 Codex 按 docs/codex/ 的规格开发完成。
 请先读 docs/POLISH-GUIDE.md、docs/codex/CODEX-BRIEF.md 的 §0 和 §10，
 并打开 templates/03-product-swipe/ 作为视觉基准。
 
