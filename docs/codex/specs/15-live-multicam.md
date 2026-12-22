@@ -66,7 +66,7 @@
 ## 9. 演示数据（`window.LIVE_MOCK`）
 ```js
 {
-  room: { title: 'LUMO 夜读专场', startedAt: '20:00' },
+  room: { title: '极极猫夜读专场', startedAt: '20:00' },
   cams: [
     { id: 'host', name: '主播近景', hue: '#F29B58', mic: true, speaking: true },
     { id: 'prod', name: '产品特写', hue: '#9CC5B8', mic: false },

@@ -5,7 +5,7 @@ window.RIVAL_MOCK = (() => {
  const range={days:7,start:'2026-11-24'};
  const rows=[
   ['nova','NOVA','穹顶阅读灯','#7AA2F7',189,48],
-  ['lumo','LUMO','褶面吊灯','#EBB577',249,96],
+  ['jjmao','JJMAO','褶面吊灯','#EBB577',249,96],
   ['orbi','ORBI','双环壁灯','#B6B4DC',329,-1],
   ['vale','VALE','蘑菇桌灯','#92C8A7',149,-1],
   ['kivo','KIVO','折页氛围灯','#DD9E9C',219,-1],

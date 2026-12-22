@@ -69,7 +69,7 @@
 ## 9. 演示数据（`window.SKU_MOCK`）
 ```js
 {
-  product: { name: 'LUMO 无线耳机（虚构品牌）', cost: 58 },
+  product: { name: '极极猫无线耳机（虚构品牌）', cost: 58 },
   colors: [ { id: 'navy', name: '藏蓝', hex: '#1E3A6E' }, /* 共 4 个 */ ],
   sizes: ['S','M','L','XL','XXL'],
   cells: { 'navy:S': { price: 129, stock: 32 }, /* 共 20 个；其中 3 个库存为 0 */ }

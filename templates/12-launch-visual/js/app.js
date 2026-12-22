@@ -16,7 +16,7 @@ function artwork(item, i) {
       (i + 1) +
       "</text>" +
       StudioArt.object(item.art, shade) +
-      '<text x="16" y="298" fill="#232022" font-size="10" letter-spacing="3">LUMO　 /　 EDITIONS</text>';
+      '<text x="16" y="298" fill="#232022" font-size="10" letter-spacing="3">JJMAO　 /　 EDITIONS</text>';
   return StudioArt.svg(body, "0 0 320 320");
 }
 $("main").innerHTML =

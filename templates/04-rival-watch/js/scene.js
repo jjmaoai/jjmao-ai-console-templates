@@ -13,7 +13,7 @@ window.RivalScene = (() => {
   const framing=['translate(-25 10) scale(.94)','translate(36 -16) rotate(6 280 138)','translate(-57 -22) scale(1.16)'];
   const designs={
    nova:stand+path('M195 137Q200 66 264 57Q335 45 357 137Z',m)+ellipse(276,137,81,9,'#ede3c9')+ellipse(276,138,65,5,'#fff7d7'),
-   lumo:wire('M280 0V67','#4a3732',3)+path('M265 65Q227 84 197 146Q280 169 363 146Q332 84 295 65Z',b)+rib+ellipse(280,146,83,8,'#ffeac2'),
+   jjmao:wire('M280 0V67','#4a3732',3)+path('M265 65Q227 84 197 146Q280 169 363 146Q332 84 295 65Z',b)+rib+ellipse(280,146,83,8,'#ffeac2'),
    orbi:wire('M278 67v100',b,11)+'<g transform="rotate(-26 280 138)">'+wire('M280 65a55 73 0 1 1-.1 0',m,13)+wire('M281 69a50 68 0 1 1-.1 0','#f9eacc',3)+'</g><g transform="rotate(28 286 132)">'+wire('M286 89a34 54 0 1 1-.1 0',b,10)+'</g>',
    vale:path('M264 119h30l12 79q-28 17-54 0z',m)+path('M199 128q4-77 80-79 72 0 83 79z',pearl)+ellipse(280,128,81,9,'#c2c4a8')+ellipse(280,129,73,5,'#f5e7cb'),
    kivo:ellipse(280,204,57,7,b)+path('m223 197 36-133 59 14 26 121z',m)+Array.from({length:15},(_,i)=>wire('M'+(259+i*4)+' '+(64+i)+' L'+(224+i*8)+' 197',i%2?'#fff0c1':'#704944',2)).join(''),

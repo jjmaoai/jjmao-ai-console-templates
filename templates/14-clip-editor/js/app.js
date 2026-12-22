@@ -26,7 +26,7 @@ $("main").innerHTML =
   [1, 1.5, 3, 5, 7, 9]
     .map((b, i) => '<i style="--b:' + b + "px;--r:" + (96 - i * 12) + '%"></i>')
     .join("") +
-  '</div><div class="tag badge">✦　LUMO STUDIO</div><strong id="subtitle"></strong><div id="safe" hidden>字幕安全区</div></div><section class="panel"><div class="tag">Color laboratory</div><h2>画面调色</h2><div id="presets"></div><div class="between"><span>字幕样式</span><div id="styles"></div></div>' +
+  '</div><div class="tag badge">✦　JJMAO STUDIO</div><strong id="subtitle"></strong><div id="safe" hidden>字幕安全区</div></div><section class="panel"><div class="tag">Color laboratory</div><h2>画面调色</h2><div id="presets"></div><div class="between"><span>字幕样式</span><div id="styles"></div></div>' +
   btn("VIEW EXPORT　↗", "export", "primary") +
   '</section></section><section class="timeline"><div class="between"><div class="row"><b id="time"></b>' +
   btn("▶", "play", "", 'aria-label="播放或暂停"') +

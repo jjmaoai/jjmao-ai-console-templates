@@ -57,7 +57,7 @@ function content(s) {
     i +
     '" style="background:' +
     esc(s.bg) +
-    '"><div class="label">LUMO　/　LIGHT OBJECTS</div><div class="serial">' +
+    '"><div class="label">JJMAO　/　LIGHT OBJECTS</div><div class="serial">' +
     [
       "FD—02",
       "01 / 03",

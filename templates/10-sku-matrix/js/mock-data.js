@@ -1,7 +1,7 @@
 // 本地演示数据。字段单位见 README 和对应规格。
 window.SKU_MOCK = {
   "product": {
-    "name": "LUMO 无线耳机",
+    "name": "极极猫无线耳机",
     "cost": 58
   },
   "colors": [

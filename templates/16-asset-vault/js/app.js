@@ -50,7 +50,7 @@ function art(a) {
   if (a.type === "model") return portrait(n);
   if (a.type === "copy")
     return (
-      '<div class="wordart"><small>LUMO　/　COPY</small><b>' +
+      '<div class="wordart"><small>JJMAO　/　COPY</small><b>' +
       ["QUIET<br>HOURS", "LESS<br>IS MORE", "LATE<br>LIGHT"][n % 3] +
       "</b></div>"
     );

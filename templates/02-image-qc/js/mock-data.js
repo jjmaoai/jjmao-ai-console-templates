@@ -9,7 +9,7 @@
    ========================================================================== */
 window.QC_MOCK = {
   product: {
-    name: 'LUMO 折叠台灯 · 包装主图',
+    name: '极极猫折叠台灯 · 包装主图',
     sku: 'LM-FD-02 / 鼠尾草绿',
     batch: 'AI 换背景 · 批次 #2611',
     model: 'SceneGen v3（虚构）'
@@ -25,9 +25,9 @@ window.QC_MOCK = {
     },
     {
       id: 'brand', no: '02', title: '品牌字错写', level: '高',
-      desc: '品牌名「LUMO」被生成成「LUNO」，字形还有轻微倾斜。',
+      desc: '品牌名「JJMAO」被生成成「JJMA0」，字形还有轻微倾斜。',
       point: [400, 168], focus: { cx: 400, cy: 210, w: 300 }, fixMs: 1200,
-      refNote: '参考：LUMO', badge: [16, 6]
+      refNote: '参考：JJMAO', badge: [16, 6]
     },
     {
       id: 'port', no: '03', title: 'USB-C 接口缺失', level: '中',

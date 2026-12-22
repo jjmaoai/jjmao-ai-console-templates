@@ -88,7 +88,7 @@ function hist() {
   );
 }
 $("main").innerHTML =
-  '<div class="upper"><div class="between room"><div><div class="tag">直播导播台　 /　LUMO</div><h1>夜读专场</h1></div><div class="row">' +
+  '<div class="upper"><div class="between room"><div><div class="tag">直播导播台　 /　JJMAO</div><h1>夜读专场</h1></div><div class="row">' +
   btn("评论 · 2", "chat") +
   btn("高光记录", "history") +
   '</div></div><div class="board"><section id="cams"></section><aside><div class="between"><b>当前主画面</b><small id="air"></small></div><div id="program"></div><div class="stats"><span>在线人数<b id="online"></b></span><span>成交额<b id="gmv"></b></span></div><h3>高光时刻</h3><div id="hist"></div></aside></div></div><div class="controls">' +

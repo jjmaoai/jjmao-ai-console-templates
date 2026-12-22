@@ -105,7 +105,7 @@ window.BID_MOCK = {
     },
     {
       id: "k7",
-      word: "LUMO 夜读",
+      word: "极极猫夜读",
       bid: 1.1,
       suggest: 1.4,
       rank: 2.139917695473251,
@@ -122,7 +122,7 @@ window.BID_MOCK = {
     },
     {
       id: "k8",
-      word: "LUMO 照明",
+      word: "极极猫照明",
       bid: 1.9,
       suggest: 2.2,
       rank: 2.073170731707317,

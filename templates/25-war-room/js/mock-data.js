@@ -13,7 +13,7 @@ window.WAR_MOCK = {
   heroes: [
     {
       id: "h1",
-      name: "LUMO 台灯",
+      name: "极极猫台灯",
       units: 227,
       rank: 2,
       stock: 486,

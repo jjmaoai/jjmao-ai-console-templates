@@ -1,7 +1,7 @@
 // 本地演示数据；金额单位为元，时间线单位为秒。
 window.LIVE_MOCK = {
   room: {
-    title: "LUMO 夜读专场",
+    title: "极极猫夜读专场",
     startedAt: "20:00",
   },
   cams: [

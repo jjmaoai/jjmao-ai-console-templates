@@ -19,11 +19,11 @@ function headphone(col) {
     col +
     '"/><stop offset=".75" stop-color="' +
     col +
-    '"/><stop offset="1" stop-color="#25252a"/></radialGradient></defs><ellipse cx="215" cy="312" rx="112" ry="13" fill="#7a4c4930"/><g transform="rotate(-13 205 167)"><path d="M91 208C61 -5 340 -5 311 213" fill="none" stroke="#282833" stroke-width="30"/><path d="M88 198C65 -5 338 -5 313 201" fill="none" stroke="url(#band)" stroke-width="24"/><path d="M86 186l1 50m227-50-4 52" stroke="#a39c9d" stroke-width="12"/><rect x="69" y="195" width="56" height="93" rx="25" fill="url(#band)" transform="rotate(-13 96 240)"/><rect x="111" y="197" width="27" height="86" rx="13" fill="#35343a" transform="rotate(-13 96 240)"/><rect x="259" y="195" width="46" height="96" rx="21" fill="#36343b"/><rect x="278" y="191" width="62" height="104" rx="30" fill="url(#shine)"/><path d="M297 214q14-13 25 0" fill="none" stroke="#fff" opacity=".5"/><text x="310" y="249" font-size="9" text-anchor="middle" fill="white">LUMO</text></g></svg>'
+    '"/><stop offset="1" stop-color="#25252a"/></radialGradient></defs><ellipse cx="215" cy="312" rx="112" ry="13" fill="#7a4c4930"/><g transform="rotate(-13 205 167)"><path d="M91 208C61 -5 340 -5 311 213" fill="none" stroke="#282833" stroke-width="30"/><path d="M88 198C65 -5 338 -5 313 201" fill="none" stroke="url(#band)" stroke-width="24"/><path d="M86 186l1 50m227-50-4 52" stroke="#a39c9d" stroke-width="12"/><rect x="69" y="195" width="56" height="93" rx="25" fill="url(#band)" transform="rotate(-13 96 240)"/><rect x="111" y="197" width="27" height="86" rx="13" fill="#35343a" transform="rotate(-13 96 240)"/><rect x="259" y="195" width="46" height="96" rx="21" fill="#36343b"/><rect x="278" y="191" width="62" height="104" rx="30" fill="url(#shine)"/><path d="M297 214q14-13 25 0" fill="none" stroke="#fff" opacity=".5"/><text x="310" y="249" font-size="9" text-anchor="middle" fill="white">JJMAO</text></g></svg>'
   );
 }
 $("main").innerHTML =
-  '<section class="product"><div class="label">Lumo audio　 /　Studio series</div><h1>LUMO <i>Wireless</i></h1><div class="object" id="art"></div><div id="swatches"></div><div class="spread"><span id="colorname"></span>' +
+  '<section class="product"><div class="label">JJMAO audio　 /　Studio series</div><h1>JJMAO <i>Wireless</i></h1><div class="object" id="art"></div><div id="swatches"></div><div class="spread"><span id="colorname"></span>' +
   B("▷ 预览视频", "video") +
   '</div></section><section class="sheet"><div class="label">Variant management　/　10</div><h1>SKU 矩阵</h1><nav id="filters"></nav><div id="matrix"></div><div id="bulk"></div><small>点击选择 · Shift 加选 · ⌘ / Ctrl 切换 · 拖动框选</small></section><div class="savebar"><span id="diff"></span>' +
   B("保存 ↗", "save") +

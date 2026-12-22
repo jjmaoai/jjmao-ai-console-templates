@@ -75,9 +75,9 @@
 
     // 品牌字
     if (brandOK) {
-      card += '<text x="400" y="222" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="58" letter-spacing="8" fill="#ffffff">LUMO</text>';
+      card += '<text x="400" y="222" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="58" letter-spacing="8" fill="#ffffff">JJMAO</text>';
     } else {
-      card += '<text x="400" y="222" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="58" letter-spacing="5" fill="#f2f2f2" transform="skewX(-9) translate(34 0)">LUNO</text>';
+      card += '<text x="400" y="222" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="58" letter-spacing="5" fill="#f2f2f2" transform="skewX(-9) translate(34 0)">JJMA0</text>';
     }
     card += '<text x="400" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" fill="#ffffff" fill-opacity=".72">FOLDING DESK LAMP</text>';
 
