@@ -1,16 +1,16 @@
-# 极极猫AI · 智能体中控台
+# 极极猫AI · AIAI智能体中控台
 
-出品：极极猫AI（https://jjmao.cc）。这是一套智能体中控台，包含 40 套可以直接用浏览器打开的电商 AI 工作流中控台，覆盖选品、上架、内容、发布、广告、活动、履约、客服、财务 9 大业务环节，内置本地演示数据。
+出品：极极猫AI（https://jjmao.cc）。这是一套 AIAI智能体中控台，包含 40 套可以直接用浏览器打开的电商 AI 工作流中控台，覆盖选品、上架、内容、发布、广告、活动、履约、客服、财务 9 大业务环节，内置本地演示数据。
 
-**[在线体验](https://console.jjmao.cc/) · [企业版定制 ¥4999](./enterprise/index.html) · [本机打开](./index.html) · [GitHub 仓库](https://github.com/jjmaoai/jjmao-ai-console-templates)**
+**[在线体验](https://console.jjmao.cc/) · [专属定制](./enterprise/index.html) · [本机打开](./index.html) · [GitHub 仓库](https://github.com/jjmaoai/jjmao-ai-console-templates)**
 
-[![智能体中控台首页，包含能力介绍、9 大工作流与中控台预览卡](docs/homepage.jpg)](./index.html)
+[![AIAI智能体中控台首页，包含中控台预览卡、9 大工作流与专属定制入口](docs/homepage.jpg)](./index.html)
 
 ## 怎么用？
 
 把这句话发给 AI：
 
-> 帮我打开极极猫AI 的智能体中控台（https://github.com/jjmaoai/jjmao-ai-console-templates）。如果你能操作项目文件，就帮我获取它。然后先发全部中控台的预览地址，告诉我怎么选，等我选好再动手。
+> 帮我打开极极猫AI 的 AIAI智能体中控台（https://github.com/jjmaoai/jjmao-ai-console-templates）。如果你能操作项目文件，就帮我获取它。然后先发全部中控台的预览地址，告诉我怎么选，等我选好再动手。
 
 **第一次打开，先[预览全部 40 套中控台](./index.html)。** 点卡片看实际页面，记下喜欢的编号或名称，再选一种用法告诉 AI：
 
@@ -64,9 +64,9 @@
 | 39 | 多店铺总控台 | [打开演示](./templates/39-store-fleet/) | ✅ 可用 |
 | 40 | AI 运营指挥中枢 | [打开演示](./templates/40-ops-nexus/) | ✅ 可用 |
 
-## 企业版定制
+## 专属定制
 
-想把中控台按你的业务定制并部署到团队，查看 [企业版定制 ¥4999](./enterprise/index.html)。
+想把中控台按你的业务定制并部署到团队，查看 [专属定制](./enterprise/index.html)。
 
 ## 许可
 
