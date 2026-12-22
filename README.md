@@ -2,7 +2,7 @@
 
 出品：极极猫AI（https://jjmao.cc）。这是一套智能体中控台，包含 40 套可以直接用浏览器打开的电商 AI 工作流中控台，覆盖选品、上架、内容、发布、广告、活动、履约、客服、财务 9 大业务环节，内置本地演示数据。
 
-**[在线体验](https://jjmaoai.github.io/jjmao-ai-console-templates/) · [企业版定制 ¥4999](./enterprise/index.html) · [本机打开](./index.html) · [GitHub 仓库](https://github.com/jjmaoai/jjmao-ai-console-templates)**
+**[在线体验](https://console.jjmao.cc/) · [企业版定制 ¥4999](./enterprise/index.html) · [本机打开](./index.html) · [GitHub 仓库](https://github.com/jjmaoai/jjmao-ai-console-templates)**
 
 [![智能体中控台首页，包含能力介绍、9 大工作流与中控台预览卡](docs/homepage.jpg)](./index.html)
 
