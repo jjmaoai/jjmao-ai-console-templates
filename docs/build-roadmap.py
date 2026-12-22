@@ -6,7 +6,7 @@ ROOT = os.path.dirname(HERE)
 ST = {"ready": "✅ 已完成", "next": "⏭ 下一套", "plan": "○ 规划中"}
 
 # ---------- ROADMAP.md ----------
-md = ["# AI智能体中控台 · 工作台路线图", "", "极极猫AI 出品。以下 40 套中控台使用本地模拟数据。", "",
+md = ["# AI 智能体工作台 · 路线图", "", "极极猫AI 出品。以下 40 套 AI 工作台使用本地模拟数据。", "",
       "| 编号 | 工作台 | 视觉风格 | 主要交互 | 状态 |", "|---|---|---|---|---|"]
 for gid, gname in r.GROUPS:
     md.append(f"| | **{gid} · {gname}** | | | |")
@@ -45,7 +45,7 @@ flows = []
 for g, gname in r.GROUPS:
     count = sum(1 for row in r.T if row[1] == g and row[7] == "ready")
     flows.append(f"""
-    <button class="flow" type="button" data-jump="{g}" aria-label="查看{esc(gname)}的 {count} 套中控台">
+    <button class="flow" type="button" data-jump="{g}" aria-label="查看{esc(gname)}的 {count} 套 AI 工作台">
       <span class="flow-top"><i>{g}</i><em>{count} 套</em></span>
       <strong>{esc(gname)}</strong>
       <span class="flow-desc">{esc(flow_desc.get(g, ""))}</span>
