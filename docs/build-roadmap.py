@@ -6,7 +6,7 @@ ROOT = os.path.dirname(HERE)
 ST = {"ready": "✅ 已完成", "next": "⏭ 下一套", "plan": "○ 规划中"}
 
 # ---------- ROADMAP.md ----------
-md = ["# 电商中控台模板路线图", "", "极极猫AI 出品。以下 40 套模板使用本地模拟数据。", "",
+md = ["# 智能体中控台 · 工作台路线图", "", "极极猫AI 出品。以下 40 套中控台使用本地模拟数据。", "",
       "| 编号 | 工作台 | 视觉风格 | 主要交互 | 状态 |", "|---|---|---|---|---|"]
 for gid, gname in r.GROUPS:
     md.append(f"| | **{gid} · {gname}** | | | |")
@@ -40,6 +40,17 @@ for no, group, name, bg, accent, style, feature, status in gallery_rows:
       <h2 id="title-{no}">{title}</h2>
     </a>""")
 nav = "".join(f'<button class="filter" data-group="{g}">{esc(n)}</button>' for g,n in r.GROUPS)
+flow_desc = getattr(r, "FLOW_DESC", {})
+flows = []
+for g, gname in r.GROUPS:
+    count = sum(1 for row in r.T if row[1] == g and row[7] == "ready")
+    flows.append(f"""
+    <button class="flow" type="button" data-jump="{g}" aria-label="查看{esc(gname)}的 {count} 套中控台">
+      <span class="flow-top"><i>{g}</i><em>{count} 套</em></span>
+      <strong>{esc(gname)}</strong>
+      <span class="flow-desc">{esc(flow_desc.get(g, ""))}</span>
+      <span class="flow-go">查看这 {count} 套 <b aria-hidden="true">→</b></span>
+    </button>""")
 page = Path(HERE, "home.tpl.html").read_text()
-Path(ROOT, "index.html").write_text(page.replace("{{CARDS}}", "".join(cards)).replace("{{DONE}}", str(len(cards))).replace("{{NAV}}", nav))
-print(f"已生成 {len(cards)} 张模板预览卡")
+Path(ROOT, "index.html").write_text(page.replace("{{CARDS}}", "".join(cards)).replace("{{FLOWS}}", "".join(flows)).replace("{{DONE}}", str(len(cards))).replace("{{NAV}}", nav))
+print(f"已生成 {len(cards)} 张模板预览卡，{len(flows)} 个工作流入口")

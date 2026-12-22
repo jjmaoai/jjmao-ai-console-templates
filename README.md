@@ -1,27 +1,27 @@
-# 极极猫AI · 电商中控台模板库
+# 极极猫AI · 智能体中控台
 
-出品：极极猫AI（https://jjmao.cc）。这是一套 AI 电商中控台模板库，包含 40 套可以直接用浏览器打开的电商工作台，覆盖选品、上架、商品、发布、广告、履约和财务，内置本地演示数据。
+出品：极极猫AI（https://jjmao.cc）。这是一套智能体中控台，包含 40 套可以直接用浏览器打开的电商 AI 工作流中控台，覆盖选品、上架、内容、发布、广告、活动、履约、客服、财务 9 大业务环节，内置本地演示数据。
 
-**[在线预览](https://jjmaoai.github.io/jjmao-ai-console-templates/) · [本机打开](./index.html) · [GitHub 仓库](https://github.com/jjmaoai/jjmao-ai-console-templates)**
+**[在线体验](https://jjmaoai.github.io/jjmao-ai-console-templates/) · [企业版定制 ¥4999](./enterprise/index.html) · [本机打开](./index.html) · [GitHub 仓库](https://github.com/jjmaoai/jjmao-ai-console-templates)**
 
-[![模板库首页，包含业务分类与模板预览卡](docs/homepage.jpg)](./index.html)
+[![智能体中控台首页，包含能力介绍、9 大工作流与中控台预览卡](docs/homepage.jpg)](./index.html)
 
 ## 怎么用？
 
 把这句话发给 AI：
 
-> 帮我打开极极猫AI 的电商中控台模板库（https://github.com/jjmaoai/jjmao-ai-console-templates）。如果你能操作项目文件，就帮我获取它。然后先发全部模板的预览地址，告诉我怎么选，等我选好再动手。
+> 帮我打开极极猫AI 的智能体中控台（https://github.com/jjmaoai/jjmao-ai-console-templates）。如果你能操作项目文件，就帮我获取它。然后先发全部中控台的预览地址，告诉我怎么选，等我选好再动手。
 
-**第一次打开，先[预览全部 40 套模板](./index.html)。** 点卡片看实际页面，记下喜欢的编号或名称，再选一种用法告诉 AI：
+**第一次打开，先[预览全部 40 套中控台](./index.html)。** 点卡片看实际页面，记下喜欢的编号或名称，再选一种用法告诉 AI：
 
-- **新建工作台**：「用 02 号模板，帮我做一个咖啡机商品图质检台。」
-- **改造已有中控台**：在 AI 里打开你自己的项目，然后说：「按 01 号模板的风格改我的经营看板，保留现有功能和数据接口。」
+- **新建工作台**：「用 02 号中控台，帮我做一个咖啡机商品图质检台。」
+- **改造已有中控台**：在 AI 里打开你自己的项目，然后说：「按 01 号中控台的风格改我的经营看板，保留现有功能和数据接口。」
 
 ## 进度
 
 已完成 40 / 40，完整规划见 [ROADMAP.md](ROADMAP.md)。
 
-| # | 模板 | 本机演示 | 状态 |
+| # | 中控台 | 本机演示 | 状态 |
 |---|------|------|------|
 | 01 | 店铺经营实时监控大屏（星云版） | [打开演示](./templates/01-ops-monitor/) | ✅ 可用 |
 | 02 | 商品图质检与返修台 | [打开演示](./templates/02-image-qc/) | ✅ 可用 |
@@ -63,6 +63,10 @@
 | 38 | 经营利润看板 | [打开演示](./templates/38-pnl-board/) | ✅ 可用 |
 | 39 | 多店铺总控台 | [打开演示](./templates/39-store-fleet/) | ✅ 可用 |
 | 40 | AI 运营指挥中枢 | [打开演示](./templates/40-ops-nexus/) | ✅ 可用 |
+
+## 企业版定制
+
+想把中控台按你的业务定制并部署到团队，查看 [企业版定制 ¥4999](./enterprise/index.html)。
 
 ## 许可
 
