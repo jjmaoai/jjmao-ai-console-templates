@@ -239,3 +239,15 @@ html{scroll-behavior:auto}
 .js .rv{opacity:1;transform:none;transition:none}
 .btn,.pic,.fit-card,.show-link,.faq-link{transition:none}
 }
+.qr-modal[hidden]{display:none}
+.qr-modal{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:20px}
+.qm-backdrop{position:absolute;inset:0;background:#101411d9;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.qm-card{position:relative;width:min(380px,100%);padding:28px 26px 24px;border-radius:24px;background:var(--paper);color:var(--ink);text-align:center;box-shadow:10px 10px 0 var(--lime),0 40px 80px -20px #000}
+.qm-close{position:absolute;right:14px;top:14px;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:#fff;font:400 20px/1 var(--sans);cursor:pointer;color:var(--ink)}
+.qm-close:hover{background:var(--lime)}
+.qm-eyebrow{margin:0 0 8px;font:700 10.5px/1 var(--mono);letter-spacing:.16em;color:var(--lime-ink)}
+.qm-card h2{margin:0 0 8px;font-size:24px;letter-spacing:-.03em}
+.qm-sub{margin:0 auto 16px;max-width:290px;font-size:12.5px;line-height:1.7;color:var(--sub)}
+.qm-qr{width:min(280px,100%);margin:0 auto;padding:10px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.qm-qr img{width:100%;height:auto;border-radius:8px}
+.qm-name{margin:12px 0 0;font-size:12.5px;font-weight:650;color:var(--ink-2)}
