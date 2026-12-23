@@ -25,7 +25,7 @@
 </a>
 <div class="top-right">
 <a class="back" href="../index.html">← 返回首页</a>
-<a class="top-cta js-qr" href="#contact" aria-haspopup="dialog">预约沟通 <span aria-hidden="true">↗</span></a>
+<a class="top-cta" href="#contact">预约沟通 <span aria-hidden="true">↓</span></a>
 </div>
 </div>
 </header>
@@ -37,7 +37,7 @@
 <h1>把 <span class="ai">AI 智能体</span>，<br><span class="h1-l2">变成团队每天<br class="mbr">在用的工作台</span></h1>
 <p class="lead">以 40 套电商 AI 工作流为起点，按你的业务梳理流程、定制工作台、配置岗位智能体与团队知识库，部署上线后由专家实操陪跑——交付一套明天就能上手的工作台。</p>
 <div class="actions">
-<a class="btn primary js-qr" href="#contact" aria-haspopup="dialog">预约顾问 · 加我微信 <span aria-hidden="true">↗</span></a>
+<a class="btn primary" href="#contact">预约顾问 · 加我微信 <span aria-hidden="true">↓</span></a>
 </div>
 <div class="hero-meta">
 <div><b>6<em>项</em></b><span>完整交付</span></div>
@@ -230,7 +230,7 @@
 <h2 id="contact-title">先体验，<br>再聊聊你的业务</h2>
 <p>扫码加我的微信，说明你的行业、团队规模和最想交给 AI 的环节。我会先判断这套定制适不适合你，再确认交付范围与排期。</p>
 <div class="contact-actions">
-<a class="btn primary js-qr" href="#qr-card" aria-haspopup="dialog">加我微信聊定制 <span aria-hidden="true">↗</span></a>
+<a class="btn primary" id="qr-cta" href="#qr-card">加我微信聊定制 <span aria-hidden="true">↓</span></a>
 <a class="btn ghost" href="../index.html">再逛一遍 40 套电商 AI 工作流</a>
 </div>
 <div class="contact-points">
@@ -249,17 +249,6 @@
 </section>
 </main>
 
-<div class="qr-modal" id="qr-modal" hidden>
-<div class="qm-backdrop" data-close></div>
-<div class="qm-card" role="dialog" aria-modal="true" aria-labelledby="qm-title">
-<button class="qm-close" type="button" data-close aria-label="关闭">×</button>
-<p class="qm-eyebrow">WECHAT · 加我微信</p>
-<h2 id="qm-title">扫码添加我的微信</h2>
-<p class="qm-sub">微信扫一扫，或长按识别二维码；备注「定制」或你的行业，优先通过。</p>
-<div class="qm-qr"><img src="../docs/brand/wechat_personal_qr.png" alt="极极猫AI 顾问赖晓浪的个人微信二维码" width="280" height="280"></div>
-<p class="qm-name">赖晓浪 · 极极猫AI</p>
-</div>
-</div>
 <footer>
 <div class="wrap">
 <span>极极猫AI（JJMAO）· 每天重复的活，让 AI 接手</span>
@@ -273,12 +262,9 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 }
 
-const modal=document.getElementById('qr-modal');
-function openQr(){modal.hidden=false;document.body.style.overflow='hidden';modal.querySelector('.qm-close').focus()}
-function closeQr(){modal.hidden=true;document.body.style.overflow=''}
-document.querySelectorAll('.js-qr').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openQr()}));
-modal.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',closeQr));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)closeQr()});
+const qrCard=document.getElementById('qr-card');
+const qrCta=document.getElementById('qr-cta');
+if(qrCta&&qrCard){qrCta.addEventListener('click',()=>{qrCard.classList.remove('pulse');requestAnimationFrame(()=>qrCard.classList.add('pulse'));setTimeout(()=>qrCard.classList.remove('pulse'),1400);});}
 </script>
 </body>
 </html>
